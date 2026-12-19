@@ -1,5 +1,9 @@
 # Prompt
 
+## 赠金
+
+https://g.dev/credits/devfest-tianjin-2026-2
+
 ## Prompt 1
 ```
 帮我做一个待办清单网页。
